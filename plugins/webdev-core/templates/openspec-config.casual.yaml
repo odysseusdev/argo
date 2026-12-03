@@ -1,7 +1,7 @@
-# suggested openspec/config.yaml for casual repos. draft, not yet checked against
-# the installed openspec version: confirm the `rules` keys with `openspec --help`
-# or the openspec docs before relying on it. keep openspec's own required headings
-# (e.g. "## Why", "## What Changes") so `openspec validate --strict` passes.
+# suggested openspec/config.yaml for casual repos. keys checked against openspec 2.3.0,
+# rules keyed by proposal/specs/design/tasks. quote any rule containing ": ".
+# keep openspec's own required headings (e.g. "## Why", "## What Changes") so
+# `openspec validate --strict` passes.
 
 schema: spec-driven
 
@@ -22,7 +22,7 @@ rules:
     - Each scenario is one short, testable WHEN/THEN.
     - Cover empty, loading and error scenarios for anything async.
   design:
-    - Hold solution detail here: components, files, layers (entry, service, data), and why.
+    - "Hold solution detail here: components, files, layers (entry, service, data), and why."
     - Mark new files and components (new).
     - Flag any new dependency with the alternatives considered.
   tasks:

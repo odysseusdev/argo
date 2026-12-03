@@ -31,7 +31,7 @@ each machine runs one of two profiles:
 | `templates/AGENTS.md`                            | repo instructions for any agent: structure, code, next.js and asp.net sections, ux                      | core                                     |
 | `templates/CLAUDE.md`                            | thin repo file: `@AGENTS.md` plus openspec and serena                                                   | core                                     |
 | `templates/README.md`                            | readme skeleton, styled by profile                                                                      | core                                     |
-| `templates/openspec-config.casual.yaml`          | suggested `context` and `rules` for casual repos                                                        | draft, unverified keys                   |
+| `templates/openspec-config.casual.yaml`          | suggested `context` and `rules` for casual repos                                                        | core                                     |
 | `skills/bootstrap-repo`                          | runs `openspec init`, `serena project create --index`, writes AGENTS.md + CLAUDE.md                     | suggestion                               |
 | `agents/spec-checker`                            | checks a finished openspec change against its scenarios before archive                                  | suggestion (try openspec `verify` first) |
 
@@ -44,7 +44,7 @@ each machine runs one of two profiles:
 | `skills/ado-bug`                              | drafts a bug with repro steps and current vs expected                            | core                   |
 | `skills/devops-to-openspec`                   | turns a feature plus stories already on the board into an openspec change        | suggestion             |
 | `skills/openspec-to-devops`                   | turns an openspec change into a feature plus stories, using the two skills above | suggestion             |
-| `templates/openspec-config.professional.yaml` | suggested `context` and `rules` for professional repos                           | draft, unverified keys |
+| `templates/openspec-config.professional.yaml` | suggested `context` and `rules` for professional repos                           | core                   |
 
 serena and openspec themselves are **not** bundled. install them per their own docs. serena's docs say not to install it via a plugin marketplace.
 

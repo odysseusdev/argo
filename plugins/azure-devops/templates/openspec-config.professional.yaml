@@ -1,7 +1,7 @@
-# Suggested openspec/config.yaml for professional repos. DRAFT, not yet checked against
-# the installed OpenSpec version: confirm the `rules` keys with `openspec --help`
-# or the OpenSpec docs before relying on it. Keep OpenSpec's own required headings
-# (e.g. "## Why", "## What Changes") so `openspec validate --strict` passes.
+# Suggested openspec/config.yaml for professional repos. Keys checked against OpenSpec 2.3.0,
+# rules keyed by proposal/specs/design/tasks. Quote any rule containing ": ".
+# Keep OpenSpec's own required headings (e.g. "## Why", "## What Changes") so
+# `openspec validate --strict` passes.
 
 schema: spec-driven
 
@@ -24,7 +24,7 @@ rules:
   specs:
     - Each scenario maps to one short, testable acceptance criterion.
   design:
-    - Hold all solution detail here: components, files, functions, sequence of work.
+    - "Hold all solution detail here: components, files, functions, sequence of work."
     - Name only real files and functions; mark new ones (new).
     - List downstream components and processes affected.
   tasks:

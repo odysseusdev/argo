@@ -17,7 +17,7 @@ Set up this repo in this order. Show each command before running it and stop if 
 5. **Trust check.** Read `~/.serena/serena_config.yml` (Windows: `%USERPROFILE%\.serena\serena_config.yml`). If `trusted_project_path_patterns` doesn't cover this repo, tell the user the exact pattern to add. Do not edit that file yourself.
 
 6. **AGENTS.md and CLAUDE.md.** Shared repo instructions live in `AGENTS.md` (read by every agent); `CLAUDE.md` only imports it and adds Claude-only bits.
-   - No `AGENTS.md`: copy `${CLAUDE_PLUGIN_ROOT}/templates/AGENTS.md`, delete the stack section that doesn't apply (keep both for a mixed repo), and fill the TODO lines from what you can see (scripts in package.json, test setup, solution file). Leave any TODO you can't answer and list them.
+   - No `AGENTS.md`: copy `${CLAUDE_PLUGIN_ROOT}/templates/AGENTS.md`, delete the stack section that doesn't apply (keep both for a mixed repo), and fill the TODO lines from what you can see (scripts in package.json, test setup, solution file). For any stack other than Next.js or ASP.NET, drop both stack sections and write a short one from the repo. Drop template lines that don't fit: no server code means no server-layer lines, and security and logging shrink to what applies (no secrets committed, sanitise rendered HTML). Leave any TODO you can't answer and list them.
    - `AGENTS.md` exists: don't overwrite it. Show a diff of what you'd add and ask.
    - No `CLAUDE.md`: copy `${CLAUDE_PLUGIN_ROOT}/templates/CLAUDE.md`.
    - `CLAUDE.md` exists without `@AGENTS.md`: show a diff that adds it at the top and ask. If it holds content that belongs in `AGENTS.md`, propose the move; don't do it unasked.
