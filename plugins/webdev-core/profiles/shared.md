@@ -48,6 +48,7 @@
 ## done means
 - passes the repo's ci. no ci: lint, typecheck and the relevant tests all pass.
 - tiers 2 and 3: self-review the diff before handing over (`/code-review`, plus the `spec-checker` agent for openspec changes) and fix what it finds.
+- when editing for style or length, list every fact or detail you removed in the summary. never call it "same facts" if anything was dropped.
 - end every task with a short summary: what changed by area, decisions you made for me, anything skipped (tests) or flagged (new packages, security), and how i can check it. the pr description mirrors it.
 - no screenshots or browser runs unless i ask.
 
