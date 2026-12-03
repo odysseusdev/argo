@@ -1,0 +1,19 @@
+{
+  "name": "argo",
+  "description": "Jimmy's Claude Code starter kit for Next.js and ASP.NET projects",
+  "owner": {
+    "name": "Jimmy"
+  },
+  "plugins": [
+    {
+      "name": "webdev-core",
+      "source": "./plugins/webdev-core",
+      "description": "Jimmy's profiles (shared, casual, professional), AGENTS.md + CLAUDE.md repo templates, repo bootstrap and a spec-check reviewer"
+    },
+    {
+      "name": "azure-devops",
+      "source": "./plugins/azure-devops",
+      "description": "Azure DevOps feature, user story and bug drafting, plus conversion between DevOps work items and OpenSpec changes"
+    }
+  ]
+}

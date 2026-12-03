@@ -1,0 +1,11 @@
+# os and editor junk
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# local Claude Code settings (personal, never shared)
+.claude/settings.local.json
+
+# packaged copies
+*.zip

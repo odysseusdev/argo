@@ -1,0 +1,7 @@
+{
+	"name": "azure-devops",
+	"description": "Azure DevOps feature, user story and bug drafting, plus conversion between DevOps work items and OpenSpec changes",
+	"author": {
+		"name": "odysseusdev"
+	}
+}

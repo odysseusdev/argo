@@ -1,0 +1,31 @@
+# suggested openspec/config.yaml for professional repos. DRAFT, not yet checked against
+# the installed OpenSpec version: confirm the `rules` keys with `openspec --help`
+# or the OpenSpec docs before relying on it. keep OpenSpec's own required headings
+# (e.g. "## Why", "## What Changes") so `openspec validate --strict` passes.
+
+schema: spec-driven
+
+context: |
+  Professional repo. Changes are tracked in Azure DevOps as features (business view)
+  and user stories (developer view). Write for that split.
+  Voice: Australian English, sentence case, plain short sentences, no emojis,
+  no em dashes, no consultant phrasing (seamless, robust, leverage, streamline).
+  Read the code before asking or guessing. Never invent mechanisms, triggers,
+  files or components. Where something can't be found, write
+  [to confirm: what is needed] and list it as an open question.
+  Quote names of fields, forms, views, flows, components and messages exactly.
+
+rules:
+  proposal:
+    - Why describes the problem and how things work today, never the solution.
+    - What Changes states the outcomes wanted as the state the business wants, not mechanisms or components.
+    - Impact covers who is affected and how much; only quantify from the input.
+    - Never repeat content across sections.
+  specs:
+    - Each scenario maps to one short, testable acceptance criterion.
+  design:
+    - Hold all solution detail here: components, files, functions, sequence of work.
+    - Name only real files and functions; mark new ones (new).
+    - List downstream components and processes affected.
+  tasks:
+    - Group tasks by component or deliverable slice, each group buildable and testable within one sprint.
