@@ -1,6 +1,6 @@
-# suggested openspec/config.yaml for casual repos. DRAFT, not yet checked against
-# the installed OpenSpec version: confirm the `rules` keys with `openspec --help`
-# or the OpenSpec docs before relying on it. keep OpenSpec's own required headings
+# suggested openspec/config.yaml for casual repos. draft, not yet checked against
+# the installed openspec version: confirm the `rules` keys with `openspec --help`
+# or the openspec docs before relying on it. keep openspec's own required headings
 # (e.g. "## Why", "## What Changes") so `openspec validate --strict` passes.
 
 schema: spec-driven
