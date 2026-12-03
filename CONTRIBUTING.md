@@ -4,8 +4,8 @@ thanks for pitching in. argo is a small plugin marketplace, so the process is li
 
 ## before you start
 
-- open an issue first for anything that changes how a skill, agent or profile behaves. typos and obvious fixes can go straight to a PR.
-- keep one change per PR. refactors get their own PR, never mixed into a feature.
+- open an issue first for anything that changes how a skill, agent or profile behaves. typos and obvious fixes can go straight to a pr.
+- keep one change per pr. refactors get their own pr, never mixed into a feature.
 
 ## branches and commits
 
@@ -24,16 +24,16 @@ all three need to pass.
 
 ## writing style
 
-- Australian English. no em dashes, no filler words ("seamless", "robust", "leverage").
-- markdown docs use lowercase prose. acronyms, URLs, code and proper nouns keep their normal case.
+- australian english. no em dashes, no filler words ("seamless", "robust", "leverage").
+- markdown docs use all lowercase prose, including product names, proper nouns and acronyms. only code, commands, file names and urls keep their exact case.
 - no emoji in headings.
 - `version` stays out of `plugin.json` on purpose, so installs track commits. please don't add it.
 
-## opening a PR
+## opening a pr
 
 - say what changed by area, any decisions you made, and how to check it.
-- if you change an install command in the README, run it to make sure it still works.
+- if you change an install command in the readme, run it to make sure it still works.
 
 ## licence
 
-by contributing, you agree your work is released under the [MIT licence](LICENSE).
+by contributing, you agree your work is released under the [mit licence](LICENSE).
