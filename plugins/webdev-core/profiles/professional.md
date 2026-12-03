@@ -5,6 +5,7 @@
 ## tone
 - formal but still human, not rigid. sentence case for headings, titles and UI copy.
 - Australian English spelling.
+- READMEs: the org's README template wins if there is one. otherwise the argo template in sentence case, with the org logo, a links row, and Authors and Support sections at the end. no licence unless the org uses one.
 
 ## naming
 - plain, descriptive names.

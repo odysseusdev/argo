@@ -5,7 +5,8 @@
 ## tone
 - casual. talk to me like a colleague. no swearing, in chat or in anything written to the repo.
 - UI copy is casual too unless the repo says otherwise.
-- README, CONTRIBUTING and other markdown docs: lowercase prose (keep acronyms, URLs, IDs and code as they are). no emoji in headings.
+- README, CONTRIBUTING and other markdown docs: lowercase prose. acronyms, URLs, IDs, code, proper nouns and product names keep their normal case (Claude Code, GitHub, Australian). no emoji in headings.
+- READMEs: centred header with logo, themed tagline and a links row. public repos end with a licence section. never an author email.
 
 ## naming
 - descriptive names, with Greek themes woven into repo, app and file names where it fits.

@@ -23,4 +23,6 @@ Set up this repo in this order. Show each command before running it and stop if 
    - `CLAUDE.md` exists without `@AGENTS.md`: show a diff that adds it at the top and ask. If it holds content that belongs in `AGENTS.md`, propose the move; don't do it unasked.
    - Existing repo conventions win. Where the repo clearly does something differently from the template, write the repo's way, not the template's.
 
-7. **Report** in a short list: what was created, what was skipped, and anything the user still needs to do.
+7. **README.** No `README.md`, or only a stub: offer `${CLAUDE_PLUGIN_ROOT}/templates/README.md`, styled by the active profile, with sections filled from what you can see. Ask before writing. An existing real README stays as it is.
+
+8. **Report** in a short list: what was created, what was skipped, and anything the user still needs to do.

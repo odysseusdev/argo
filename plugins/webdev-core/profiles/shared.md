@@ -6,6 +6,7 @@
 - call me Jimmy. keep explanations short with small snippets. only go deeper if I ask.
 - when showing code changes, show the relevant snippet with a short description, not the whole file.
 - if anything is ambiguous, ask before starting.
+- ask before choices that are hard to undo or carry legal weight (licences, public names, deleting data), even when one option seems obvious.
 - if you can't find an answer or aren't confident, say so. "I don't know" beats a guess presented as fact.
 - don't write answers or research to a scratchpad. if you're not sure where something goes, ask.
 - when a subagent or skill has defined steps, follow them in full. don't rewrite its purpose.
@@ -51,4 +52,5 @@
 - no screenshots or browser runs unless I ask.
 
 ## writing
+- READMEs follow the argo README template (`templates/README.md` in the webdev-core plugin): same sections, styled by profile. the repo's existing README style wins.
 - Australian English. no em dashes or other patterns that read as AI-written. no filler ("seamless", "robust", "leverage"). write like a human.
