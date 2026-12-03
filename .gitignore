@@ -9,3 +9,8 @@ Thumbs.db
 
 # packaged copies
 *.zip
+
+# dogfooding files
+.hephaestus/
+.serena/
+openspec/
