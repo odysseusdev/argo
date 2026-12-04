@@ -32,5 +32,5 @@
 
 ## styling and tokens
 
-- follow the repo. nothing set up: tailwind.
+- follow the repo. nothing set up: Tailwind and shadcn, Lucide for icons.
 - fresh apps: two token tiers in plain css, primitives (palette, spacing, type scales) feeding shadcn's semantic variables. full token pipeline (w3c token json + style dictionary) only for a shared design system package.

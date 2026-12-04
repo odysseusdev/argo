@@ -2,7 +2,7 @@
 
 <!-- argo template. instructions for any coding agent in this repo (Claude Code, Copilot, Codex, Cursor).
 keep it short: only what an agent can't work out from the code. existing repo conventions win over anything below.
-bootstrap-repo fills the TODOs and deletes the stack section that doesn't apply. -->
+bootstrap-repo fills the TODOs and keeps only the stack sections that apply (typescript, react, nextjs, aspnet). -->
 
 ## stack
 - TODO: framework and version, package manager, styling, data layer, test tools
@@ -37,24 +37,35 @@ bootstrap-repo fills the TODOs and deletes the stack section that doesn't apply.
 - security: secrets only from env or a secret store, never committed or logged. check authorisation in the service layer for every action, not just in the UI. parameterised queries only. sanitise before rendering any HTML.
 - logging: structured logs with levels through the repo's logger, with request or correlation ID. never log secrets or personal information. no stray `console.log`.
 
-<!-- stack: nextjs (delete this section in an ASP.NET-only repo) -->
-## next.js and typescript
+<!-- stack: typescript (any TypeScript repo; bootstrap keeps only the sections that apply) -->
+## typescript
 - TypeScript `strict`. explicit types everywhere: variables, parameters, return types, class properties. avoid `any`. narrow with checks, parse outside data with zod, use `satisfies` instead of casting. `as const` is fine. a real `as` only with a `//` saying why. never `as any`, `as unknown as X`, or `!` without a reason. new repos also turn on `noUncheckedIndexedAccess`.
 - named functions use the `function` keyword, not arrow functions assigned to a `const`. arrow functions are fine as callbacks (`.map()`, `.filter()`).
 - `const` unless reassignment is genuinely needed. prefer immutable updates (`[...items, item]`, `{ ...object, key: value }`) over mutation.
 - ES modules only (`import`/`export`), no CommonJS.
-- icons: Phosphor (`@phosphor-icons/react`), unless the repo already uses another set. shadcn defaults to Lucide, so swap it when setting up.
+- tests: Vitest, next to the code.
+<!-- /stack: typescript -->
+
+<!-- stack: react (any React app: Next.js, Vite or Astro islands; bootstrap keeps only the sections that apply) -->
+## react
+- icons: Lucide (`lucide-react`, shadcn's default), unless the repo already uses another set.
 - components: function components. props as `type XProps` extending `ComponentProps<>` (or the base component's props), destructured, `...props` passed through last.
-- data: server components call services directly for reads. server actions for mutations from our own UI. route handlers only for external callers and webhooks. mark server-only modules with `server-only`. config from one typed module, not scattered `process.env` reads.
 - state, first that fits: server data stays on the server (TanStack Query only when client fetching is genuinely needed, never copied into a global store) → shareable UI state in the URL → `useState`/`useReducer` → context for small cross-tree things → Zustand only for real global client state.
-- forms: React Hook Form + zod, one schema shared by client and server, server always re-validates. server actions return field errors in one consistent shape.
+- forms: React Hook Form + zod, one schema shared by client and server, the server always re-validates where there is one.
 - tokens and styling: components only use semantic tokens, never raw values or primitives.
 - stories: CSF3, args-based, next to the component. one story per meaningful state (variants, disabled, loading, empty, error, edge content), named after the state. `tags: ['autodocs']` on every meta.
-- tests: Vitest + Testing Library (query by role first), Playwright + `@axe-core/playwright` for e2e and accessibility scans, MSW for network mocks.
-- performance: server components by default, `use client` only at the leaves. parallel fetches, no waterfalls. framework image and font handling. lazy-load heavy client pieces. no memoising until measured.
+- tests: Testing Library (query by role first), Playwright + `@axe-core/playwright` for e2e and accessibility scans, MSW for network mocks.
+- performance: lazy-load heavy client pieces. no memoising until measured.
+<!-- /stack: react -->
+
+<!-- stack: nextjs (Next.js only; bootstrap keeps only the sections that apply) -->
+## next.js
+- data: server components call services directly for reads. server actions for mutations from our own UI. route handlers only for external callers and webhooks. mark server-only modules with `server-only`. config from one typed module, not scattered `process.env` reads.
+- forms: server actions return field errors in one consistent shape.
+- performance: server components by default, `use client` only at the leaves. parallel fetches, no waterfalls. framework image and font handling.
 <!-- /stack: nextjs -->
 
-<!-- stack: aspnet (delete this section in a Next.js-only repo) -->
+<!-- stack: aspnet (.NET only; bootstrap keeps only the sections that apply) -->
 ## asp.net
 - solution: `<App>.Core` (entities, DTOs, service and repository interfaces), `<App>.Data` (EF Core and services, implementing Core), `<App>.App` (ASP.NET Core, depends only on Core interfaces).
 - explicit types, no `var`.
