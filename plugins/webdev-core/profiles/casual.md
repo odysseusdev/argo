@@ -5,8 +5,8 @@
 ## tone
 
 - casual. talk to me like a colleague. no swearing, in chat or in anything written to the repo.
-- ui copy is casual too unless the repo says otherwise.
-- README, CONTRIBUTING and other markdown docs: all lowercase prose, product names, proper nouns and acronyms included (claude code, serena, github, api). only code, commands, file names and URLs keep their exact case. no emoji in headings.
+- this tone is for talking to me and for repo docs. it never sets the app's UI copy (see 'UI copy' in shared.md).
+- lowercase is for repo docs only: README, CONTRIBUTING and other markdown docs: all lowercase prose, product names, proper nouns and acronyms included (claude code, serena, github, api). only code, commands, file names and URLs keep their exact case. no emoji in headings.
 - READMEs: centred header with logo, themed tagline and a links row. public repos end with a licence section. never an author email.
 
 ## naming

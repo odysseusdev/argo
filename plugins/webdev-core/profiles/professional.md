@@ -3,7 +3,7 @@
 <!-- Argo profile. Imported from ~/.claude/CLAUDE.md on machines using the professional profile. Pairs with the azure-devops plugin. -->
 
 ## Tone
-- Formal but still human, not rigid. Sentence case for headings, titles and UI copy.
+- Formal but still human, not rigid. Sentence case for headings and titles in docs. This tone is for talking to me and for repo docs. It never sets the app's UI copy (see "UI copy" in shared.md).
 - Australian English spelling.
 - READMEs: the org's README template wins if there is one. Otherwise the Argo template in sentence case, with the org logo, a links row, and Authors and support sections at the end. No licence unless the org uses one.
 

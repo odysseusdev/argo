@@ -55,3 +55,4 @@
 ## writing
 - READMEs follow the argo README template (`templates/README.md` in the webdev-core plugin): same sections, styled by profile. the repo's existing README style wins.
 - australian english. no em dashes or other patterns that read as ai-written. no filler ("seamless", "robust", "leverage"). write like a human.
+- UI copy (anything a user of the app sees or hears: labels, buttons, headings, messages, placeholders, page titles, accessible names) is defined per project, from its designs and OpenSpec explore or design docs. never carry my profile's tone or lowercase into it. nothing defined yet: plain, neutral sentence case with normal punctuation, and ask before inventing a voice.
